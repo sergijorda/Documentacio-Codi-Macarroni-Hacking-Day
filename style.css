@@ -1,0 +1,162 @@
+/* Fonts medievals i colors pergamí */
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'MedievalSharp', cursive;
+    background: url('img/fons/background.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #3e2f1c;
+}
+
+/* Contenidor principal */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: rgba(50, 30, 0, 0.85);
+    padding: 20px;
+    border-right: 4px solid #a67c52;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.5);
+}
+
+.sidebar h2 {
+    text-align: center;
+    color: #ffd700;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 0 #000;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    padding: 12px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    background: rgba(190, 175, 91, 0.1);
+    color: wheat;
+    border-color: #3e2f1c;
+    border: 2px solid;
+    border-radius: 8px ;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.sidebar ul li:hover {
+    background: rgba(255, 215, 0, 0.4);
+    color: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #ffd700;
+}
+
+/* Contingut principal */
+.content {
+    flex: 1;
+    padding: 30px;
+    background-color: rgba(255, 245, 220, 0.9);
+    overflow-y: auto;
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+/* Subtabs */
+.subtabs {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.subtabs button {
+    font-family: 'MedievalSharp', cursive;
+    background-color: #8b4513;
+    color: #ffd700;
+    border: 2px solid #a67c52;
+    padding: 8px 15px;
+    margin-right: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.subtabs button:hover {
+    background-color: #5c2a00;
+    transform: rotate(-2deg) scale(1.1);
+    box-shadow: 0 0 10px #ffd700;
+}
+
+/* Subcontent */
+.subcontent {
+    display: none;
+    padding: 15px;
+    background-color: rgba(222, 184, 135, 0.3);
+    border: 2px dashed #a67c52;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.subcontent.active {
+    display: block;
+    animation: fadeIn 0.7s ease-in;
+}
+
+/* Taules medievals */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 2px solid #8b4513;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(255, 228, 181, 0.8);
+}
+
+/* Imatges amb marc medieval */
+img {
+    max-width: 100%;
+    border: 5px solid #8b4513;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    margin-top: 15px;
+}
+
+/* Animació suau */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Scroll personalitzat */
+.content::-webkit-scrollbar {
+    width: 12px;
+}
+
+.content::-webkit-scrollbar-track {
+    background: rgba(139,69,19,0.3);
+}
+
+.content::-webkit-scrollbar-thumb {
+    background: #8b4513;
+    border-radius: 10px;
+}

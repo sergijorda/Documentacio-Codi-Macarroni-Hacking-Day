@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKING DAY - Documentació</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Menú lateral -->
+        <nav class="sidebar">
+            <h2>HACKING DAY</h2>
+            <ul>
+                <li onclick="showContent('inici')">INICI</li>
+                <li onclick="showContent('proves')">PROVES</li>
+                <li onclick="showContent('instalacions')">INSTAL·LACIONS</li>
+                <li onclick="showContent('copiesSeguretat')">COPIES DE SEGURETAT</li>
+                <li onclick="showContent('actes')">ACTES</li>
+
+            </ul>
+        </nav>
+
+        <!-- Contingut principal -->
+        <main class="content">
+            <!-- INICI -->
+            <div id="inici" class="section active">
+                <h1>Benvingut a HACKING DAY</h1>
+                <h3>FET PER: Sergi Jordà, Joel Ogalla, Arnau Esquís i Roger Dilmé</h3>
+                <p>Us posem en context!</p>
+                <img src="img/inici/imatge1.png" alt="">
+            </div>
+
+            <!-- PROVES -->
+            <div id="proves" class="section">
+                <h1>Proves</h1>
+                <div class="subtabs">
+                    <button onclick="showSubtab('prova1', this)">Prova 1</button>
+                    <button onclick="showSubtab('prova2', this)">Prova 2</button>
+                    <button onclick="showSubtab('prova3', this)">Prova 3</button>
+                    <button onclick="showSubtab('prova4', this)">Prova 4</button>
+                    <button onclick="showSubtab('prova5', this)">Prova 5</button>
+                </div>
+                <div class="subcontent" id="prova1">
+                    <h1>PROVA DE CLASSE</h1><br>
+                    <h3>Vam anar a la classe on estarien els alumnes de SMX i vam extreure aquestes dades a simple vista:</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Quantitat</th>
+                                <th>Article</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>30</td><td>Monitors</td></tr>
+                            <tr><td>2</td><td>Ventiladors</td></tr>
+                            <tr><td>1</td><td>Rellotge</td></tr>
+                            <tr><td>8</td><td>Penjadors</td></tr>
+                            <tr><td>1</td><td>Pissarra</td></tr>
+                            <tr><td>1</td><td>Projector</td></tr>
+                            <tr><td>14</td><td>Fluorescents</td></tr>
+                            <tr><td>25</td><td>Cadires</td></tr>
+                            <tr><td>1</td><td>Armari</td></tr>
+                            <tr><td>2</td><td>Altaveus</td></tr>
+                        </tbody>
+                    </table>
+
+                    <br><h3>Al buscar alguna cosa més divertida i més complexa vam veure que darrere de cada ordinador de la classe hi ha un cadenat de diferent color, així que els vam comptar i vam extreure les següents dades:</h3>
+                    
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Color</th>
+                                <th>Quantitat</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Blau clar</td><td>4</td></tr>
+                            <tr><td>Blau fosc</td><td>4</td></tr>
+                            <tr><td>Groc</td><td>4</td></tr>
+                            <tr><td>Negre</td><td>3</td></tr>
+                            <tr><td>Rosa</td><td>3</td></tr>
+                            <tr><td>Taronja</td><td>4</td></tr>
+                            <tr><td>Verd llima</td><td>3</td></tr>
+                            <tr><td>Vermell</td><td>3</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3>Els cadenats són com els de la següent imatge:</h3>
+                    <img src="img/prova1/imatge1.png" alt="">
+
+                    <h3>Amb aquests cadenats vam poder extreure la següent contrasenya 44433433; aquesta serà necessària per entrar a l'usuari de hday i començar el projecte.</h3>
+
+                </div>
+
+                <div class="subcontent" id="prova2">
+                    <h1>PROVA LINUX</h1>
+
+                    <h3>1r Creem dins la primera prova 5 carpetes on poden obtenir informació:</h3>
+                    <img src="img/prova2/imatge1.png" alt="">
+               
+                    <h3>2n Dins la primera carpeta //CARPETA1//, tenim un fitxer amb la primera informació:</h3>
+                    <img src="img/prova2/imatge2.png" alt="">
+                 
+                    <h3>3r Surten de la primera carpeta per entrar dins la segona carpeta //CARPETA2//. A pista.txt veuran informació valuosa, però la informació més important serà dins de l'arxiu comprimit que es troba a pista3.txt.</h3>
+                    <img src="img/prova2/imatge3.png" alt="">
+                    <img src="img/prova2/imatge4.png" alt="">
+
+                    <h3>4t Al entrar a la tercera carpeta //CARPETA3// veuran dos arxius. Un d'ells es diu llegeixARA.txt, on no hi ha res d'informació valuosa. El segon arxiu, que es diu aqui_NO_Crec.txt, conté una pista.</h3>
+                    <img src="img/prova2/imatge5.png" alt="">
+                    <img src="img/prova2/imatge6png.png" alt="">
+
+                    <h3>5è Quan acabin l'operació i el resultat doni 5, entraran a la carpeta5, on hi haurà la resposta final per continuar amb les altres proves.</h3>
+                    <img src="img/prova2/imatge7.png" alt="">
+
+                    <h3>COM QUEDA LA PROVA:</h3>
+                    <img src="img/prova2/imatge8.png" alt="">
+                </div>
+
+                <div class="subcontent" id="prova3">
+                    <h1>PROVA HTML</h1>
+                    <br><h3>Per la prova de HTML vam crear una pàgina on hi ha un mapa que pots il·luminar amb una torxa; amb això pots veure les diferents proves. Per obtenir la pista has de posar la primera lletra de cada lloc, de dalt a baix i d'esquerra a dreta. A continuació deixo l'enllaç de la pàgina:</h3>
+                    <br><img src="img/prova3/imatge2.png" width="600" height="300"><br>
+                    <a href="https://jogallar.github.io/HackingDay/">Visitar prova HTML</a><br>
+
+                    <br><h3>Quan es troba la pista, apareix un missatge clar on cal inspeccionar la pàgina i es troba la paraula secreta, com mostra la següent imatge:</h3>
+                    <img src="img/prova3/image1.png" width="600" height="300">
+                </div>
+
+                <div class="subcontent" id="prova4">
+                    <h1>PROVA PROGRAMACIÓ</h1>
+                    <h3>Per la prova de programació, primer vam informar-nos del llenguatge que tocava: Python, així que vam fer la prova senzilla.</h3>
+                    <br><img src="img/prova4/imatge1.png" alt="">
+
+                    <br><h3>Per completar la prova vam fer una pàgina web amb informació bàsica i un compilador dins ella. Seguint unes instruccions, generaran un codi que donarà una paraula necessària per passar a la següent prova. Enllaç a la pàgina:</h3>
+                    <img src="img/prova4/imatge2.png" width="400" height="500"><br>
+                    <a href="https://sergijorda.github.io/hackingDay/">Visitar prova programació</a><br>
+                </div>
+
+                <div class="subcontent" id="prova5">
+                    <h1>PROVA MINECRAFT</h1>
+                    <h3>Per acabar vam fer una prova divertida pels alumnes: un circuit de Minecraft creat per nosaltres amb ajuda de les Oculus per gaudir millor de l’experiència. Per fer-ho possible vam utilitzar un mod anomenat Vivecraft.</h3><br>
+                    <img src="img/prova5/imatge1.png" alt="">
+                    <h3>La prova consisteix en el següent: hi ha 6 pisos; a cada pis et trobes amb 3 portes i només una és correcta. Per saber quina és, hi ha una pregunta sobre hardware amb respostes sobre cada porta. Si entres per la porta incorrecta, cauràs; si és correcta, continuaràs.</h3>
+                    <br><img src="img/prova5/imatge2.png" width="800" height="400"><br>
+                    <img src="img/prova5/imatge3.png" width="800" height="400"><br>
+                    <h3>Al completar tot el circuit correctament, trobaràs el projecte final: el castell amb el missatge final.</h3><br>
+                    <img src="img/prova5/imatge4.png" width="800" height="400"><br>
+                    <img src="img/prova5/imatge5.png" width="800" height="400">
+                </div>
+            </div>
+
+            <!-- INSTAL·LACIONS -->
+            <div id="instalacions" class="section">
+                <h1>Instal·lacions</h1>
+                <div class="subtabs">
+                    <button onclick="showSubtab('instal1', this)">Instal·lació 1</button>
+                    <button onclick="showSubtab('instal2', this)">Instal·lació 2</button>
+                </div>
+                <div class="subcontent" id="instal1">
+                    <h1>INSTAL·LACIÓ HDAY AMB PYTHON</h1><br>
+
+                    <h3>Comencem la instal·lació de hday, primer com a administrador fent update i upgrade per tenir el sistema actualitzat i segur.</h3>
+                    <br><img src="img/instalacio1/imatge2.png" alt="">
+
+                    <h3>Instalem MariaDB server, que serà la nostra base de dades.</h3>
+                    <br><img src="img/instalacio1/imatge3.png" alt="">
+                    <br><img src="img/instalacio1/imatge4.png" alt="">
+                   
+                    <h3>Instalem Python3</h3>
+                    <br><img src="img/instalacio1/imatge5.png" alt="">
+
+                    <h3>Configurem usuari a MySQL per guardar els usuaris del nostre script</h3>
+                    <br><img src="img/instalacio1/imatge6.png" alt="">
+
+                    <h3>Creem l'usuari hday</h3>
+                    <br><img src="img/instalacio1/imatge7.png" alt="">
+
+                    <h3>Descarreguem l'script des de GitHub</h3>
+                    <br><img src="img/instalacio1/imatge8.png" alt="">
+
+                    <h3>Descarreguem unzip per descomprimir master.zip</h3>
+                    <br><img src="img/instalacio1/imatge9.png" alt="">
+                    <br><img src="img/instalacio1/imatge10.png" alt="">
+
+                    <h3>Canviem el nom i posem permisos a hday.sh</h3>
+                    <br><img src="img/instalacio1/imatge11.png" alt="">
+
+                    <h3>Dins del directori logica copiem l'arxiu exemple-claus.py a claus.py</h3>
+                    <br><img src="img/instalacio1/imatge12.png" alt="">
+
+                    <h3>Modifiquem les claus per defecte i posem la nostra contrasenya segura per la base de dades</h3>
+                    <br><img src="img/instalacio1/imatge13.png" alt="">
+
+                    <h3>Reiniciem el servei per comprovar que tot està correcte</h3>
+                    <br><img src="img/instalacio1/imatge14.png" alt="">
+
+                    <h3>Afegim línies per trobar l'script dins /etc/ssh/sshd_config</h3>
+                    <br><img src="img/instalacio1/imatge15.png" alt="">
+
+                    <h3>Comprovem que tot funciona correctament i ara podem executar hday.sh</h3>
+                    <br><img src="img/instalacio1/imatge16.png" alt="">
+                    <br><img src="img/instalacio1/imatge17.png" alt="">
+                </div>
+
+                <div class="subcontent" id="instal2">
+                    <h1>INSTAL·LACIÓ OCULUS PER JUGAR A MINECRAFT</h1><br>
+
+                    <h3>Primer hem instal·lat Steam i l’aplicació SteamVR al nostre ordinador per poder gestionar la realitat virtual.</h3>
+                    <br><img src="img/instalacio2/imatge1.jpeg" alt="">
+
+                    <h3>Hem descarregat el mod Vivecraft des de la seva pàgina oficial i l’hem instal·lat seleccionant la versió de Minecraft corresponent.</h3>
+                    <br><img src="img/instalacio2/imatge2.jpeg" alt="">
+
+                    <h3>Hem connectat les Oculus a l’ordinador mitjançant cable (Oculus Link)</h3>
+                    <br><img src="img/instalacio2/imatge3.png" alt="">
+
+                    <h3>Finalment, hem iniciat SteamVR i hem obert Minecraft amb el perfil de Vivecraft. Així hem pogut jugar en realitat virtual utilitzant les ulleres Oculus.</h3>
+                    <br><img src="img/instalacio2/imatge4.png" alt="">
+                </div>
+            </div>
+
+            <!-- COPIES DE SEGURETAT -->
+            <div id="copiesSeguretat" class="section">
+                <h1>COPIES DE SEGURETAT</h1>
+                <br><img src="img/copiesSeguretat/imatge1.png" alt="">
+            </div>
+
+ 
+            <!-- ACTES -->
+            <div id="actes" class="section">
+                <h1>Actes</h1>
+                <div class="subtabs">
+                    <button onclick="showSubtab('acte1', this)">Acte 1</button>
+                    <button onclick="showSubtab('acte2', this)">Acte 2</button>
+                    <button onclick="showSubtab('acte3', this)">Acte 3</button>
+                    <button onclick="showSubtab('acte4', this)">Acte 4</button>
+                </div>
+                <div class="subcontent" id="acte1">
+                    <h1>ACTE 1</h1>
+                    <br><img src="img/acte1/imatge1.png" alt="">
+                    <br><img src="img/acte1/imatge2.png" alt="">
+                    <br><img src="img/acte1/imatge3.png" alt="">
+                </div>
+
+                <div class="subcontent" id="acte2">
+                    <h1>ACTE 2</h1>
+                    <br><img src="img/acte2/imatge1.png" alt="">
+                    <br><img src="img/acte2/imatge2.png" alt="">
+                    <br><img src="img/acte2/imatge3.png" alt="">
+                </div>
+
+                <div class="subcontent" id="acte3">
+                    <h1>ACTE 3</h1>
+                    <br><img src="img/acte3/imatge1.png" alt="">
+                    <br><img src="img/acte3/imatge2.png" alt="">
+                    <br><img src="img/acte3/imatge3.png" alt="">
+                </div>
+
+                <div class="subcontent" id="acte4">
+                    <h1>ACTE 4</h1>
+                    <br><img src="img/acte4/imatge1.png" alt="">
+                    <br><img src="img/acte4/imatge2.png" alt="">
+                    <br><img src="img/acte4/imatge3.png" alt="">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
